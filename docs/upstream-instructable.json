@@ -1,0 +1,1593 @@
+{
+    "favorites": 253,
+    "featureFlag": true,
+    "keywords": [
+        "Arduino",
+        "Color",
+        "Colors",
+        "Organization",
+        "Candy",
+        "3D",
+        "Printing",
+        "Design",
+        "Sort"
+    ],
+    "commentingEnabled": true,
+    "urlString": "Arduino-MM-Color-Sorter",
+    "downloadUrl": "https://content.instructables.com/F0V/J2GM/KPTRPUA7/F0VJ2GMKPTRPUA7.png",
+    "publishDate": "2021-06-13 09:06:59.0",
+    "usesAutodeskSoftware": false,
+    "showUrl": "/Arduino-MM-Color-Sorter/",
+    "title": "Arduino M&M Color Sorter",
+    "type": "Step by Step",
+    "locale": "en_US",
+    "homePageFeatureGiftSent": false,
+    "indexTags": ["internal"],
+    "supplies": "<p>Arduino Uno<\/p>\n<p>Stepper Motor (part# 28BYJ-48)<\/p>\n<p>Stepper Motor Driver (part# ULN2003)<\/p>\n<p>Servo Motor (part# SG90)<\/p>\n<p>Limit Switch (part # DBWDKG-FT01)<\/p>\n<p>Photo-resistor<\/p>\n<p>RGB LED<\/p>\n<p>White LED<\/p>\n<p>220 Ohm Resistors (4)<\/p>\n<p>10 Kilo Ohm Resistor<\/p>\n<p>3\" 6-32 bolts and nuts (3)<\/p>\n<p>Jam Jar (Brand: Bonne Mamon)<\/p>\n<p>Plastic Water Bottle (Brand: SmartWater)<\/p>\n<p>0.8mm plexiglass<\/p>\n<p>A BUNCH OF M&amp;MS (for experimentation, of course)<\/p>",
+    "coverImage": {
+        "image": true,
+        "embedType": "NONE",
+        "name": "FGSQKWJKPSCAMGU.png",
+        "modifiedDate": "2021-06-12 09:55:32.0",
+        "width": 1912,
+        "mosaic": false,
+        "downloadUrl": "https://content.instructables.com/F0V/J2GM/KPTRPUA7/F0VJ2GMKPTRPUA7.png",
+        "imageNotes": [],
+        "id": "F0VJ2GMKPTRPUA7",
+        "height": 1593
+    },
+    "maxStepsAllowed": 151,
+    "id": "EUJE81NKPQWTOY9",
+    "editVersion": 453,
+    "views": 36613,
+    "hideFromSearchEngine": false,
+    "numStepsByWordCount": 2,
+    "featuredBy": "seamster",
+    "comments": 36,
+    "finalistContestEntries": [{
+        "onlyUS": false,
+        "bannerUrlMedium": "https://content.instructables.com/FK0/DVSE/KOU1Q6ZF/FK0DVSEKOU1Q6ZF.jpg",
+        "urlString": "rainbow2021",
+        "bannerUrl": "https://content.instructables.com/FK0/DVSE/KOU1Q6ZF/FK0DVSEKOU1Q6ZF.jpg",
+        "bannerFileId": "FK0DVSEKOU1Q6ZF",
+        "title": "Colors of the Rainbow Contest",
+        "locale": "en_US",
+        "type": "CONTEST",
+        "studentPrizeCount": 0,
+        "prizeCount": 30,
+        "bannerUrlLarge": "https://content.instructables.com/FK0/DVSE/KOU1Q6ZF/FK0DVSEKOU1Q6ZF.jpg",
+        "prizeLevel": "Grand Prize",
+        "studentOnly": false,
+        "indexTags": ["internal"],
+        "bannerUrlSmall": "https://content.instructables.com/FK0/DVSE/KOU1Q6ZF/FK0DVSEKOU1Q6ZF.jpg",
+        "hasAppleProducts": false,
+        "id": "VEXM0WXKOLH2PHP",
+        "state": "closed",
+        "deadline": "2021-07-19 23:59:00",
+        "startDate": "2021-05-24 00:00:00",
+        "resourceType": "InstructablesContest"
+    }],
+    "author": {
+        "website": {
+            "title": "more projects linked here!",
+            "url": "http://www.jackmonaco.design"
+        },
+        "downloadUrl": "https://content.instructables.com/FBX/D330/KPSCA1PU/FBXD330KPSCA1PU.jpg",
+        "about": "I'm Jack and I like to make stuff :)",
+        "id": "MUKYXX5IBOX0AQH",
+        "screenName": "Jackofalltrades_",
+        "isAdmin": false,
+        "followersCount": 126,
+        "recent": [
+            {
+                "urlString": "Semi-Acoustic-Electric-Guitar-From-Scratch",
+                "downloadUrl": "https://content.instructables.com/F7U/4AB9/K4UVUUKI/F7U4AB9K4UVUUKI.jpg",
+                "title": "Semi-Acoustic Electric Guitar From Scratch"
+            },
+            {
+                "urlString": "Wearable-Iron-Man-Arc-Reactor-1",
+                "downloadUrl": "https://content.instructables.com/FE7/8MN6/J44FXOQL/FE78MN6J44FXOQL.jpg",
+                "title": "Wearable Iron Man Arc Reactor"
+            },
+            {
+                "urlString": "Building-a-Wall-ball-Court",
+                "downloadUrl": "https://content.instructables.com/F78/8P5I/J3UFEY1S/F788P5IJ3UFEY1S.jpg",
+                "title": "Building a Wall-ball Court"
+            },
+            {
+                "urlString": "Secret-Compartment-Jewelry-Box",
+                "downloadUrl": "https://content.instructables.com/FGF/PJ2J/IRHUPA6B/FGFPJ2JIRHUPA6B.jpg",
+                "title": "Secret Compartment Jewelry Box"
+            }
+        ]
+    },
+    "sponsoredFlag": false,
+    "steps": [
+        {
+            "stepIndex": 0,
+            "wordCount": 183,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screen Shot 2021-06-11 at 8.03.22 PM.png",
+                    "modifiedDate": "2021-06-11 20:03:53.0",
+                    "width": 1912,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FGS/QKWJ/KPSCAMGU/FGSQKWJKPSCAMGU.png",
+                    "imageNotes": [],
+                    "id": "FGSQKWJKPSCAMGU",
+                    "height": 1608
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screen Shot 2021-05-12 at 1.43.45 PM.png",
+                    "modifiedDate": "2021-06-11 14:43:07.0",
+                    "width": 1002,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FEX/NQXW/KPSCA2TR/FEXNQXWKPSCA2TR.png",
+                    "imageNotes": [],
+                    "id": "FEXNQXWKPSCA2TR",
+                    "height": 1268
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screen Shot 2021-05-12 at 3.49.12 PM.png",
+                    "modifiedDate": "2021-06-11 14:43:12.0",
+                    "width": 1108,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FFV/K4NU/KPSCA2TS/FFVK4NUKPSCA2TS.png",
+                    "imageNotes": [],
+                    "id": "FFVK4NUKPSCA2TS",
+                    "height": 1614
+                },
+                {
+                    "image": true,
+                    "embedHtmlCode": "<iframe allowfullscreen=\"\" frameborder=\"0\" height=\"576\" src=\"https://www.youtube.com/embed/6h3y0Ycefz0?feature=oembed\" width=\"1024\"><\/iframe>",
+                    "downloadUrl": "https://content.instructables.com/F9L/F0DL/KPSCAM2M/F9LF0DLKPSCAM2M.jpg",
+                    "imageNotes": [],
+                    "embedAuthor": "Jack Monaco",
+                    "embedType": "VIDEO",
+                    "name": "M&amp;amp;M Color Sorter Demo",
+                    "modifiedDate": "2021-06-11 19:43:22.0",
+                    "width": 480,
+                    "mosaic": false,
+                    "id": "F9LF0DLKPSCAM2M",
+                    "embedResourceUrl": "https://www.youtube.com/watch?v=6h3y0Ycefz0",
+                    "embedHost": "YouTube",
+                    "height": 360
+                }
+            ],
+            "showUrl": "/Arduino-MM-Color-Sorter/",
+            "id": "SVNIOPEKPQWTOY8",
+            "title": "Arduino M&M Color Sorter",
+            "body": "<p>Are you tired of sorting your m&amp;ms by hand? Looking for a silly way to spend your time and 3D printer filament? Then this is the Instructable for you.<\/p>\n<p>This is a project that I built for one of my engineering courses, in which we were challenged to use an Arduino, some basic electrical components, and a 3D printer to build something creative that implemented sensing, actuation, and autonomous sequencing. I chose to tackle the important problem of unsorted m&amp;m candies.<\/p>\n<p>This project took several weeks of testing and iteration, so in this Instructable I will just be explaining my final design, with notes on the design process and tips for how to build one yourself.<\/p>\n<p>Since I was building this project in my apartment with limited access to basic tools, I designed this project to maximize the use of my one tool, the 3D printer. Virtually no other tools are necessary, and the required electrical components are listed below.<\/p>\n<p>Also if you dig this project be sure to vote for it in the Arduino Contest and the Colors of the Rainbow Contest!<\/p>",
+            "url": "https://www.instructables.com/Arduino-MM-Color-Sorter/"
+        },
+        {
+            "stepIndex": 1,
+            "wordCount": 405,
+            "files": [{
+                "image": true,
+                "embedType": "NONE",
+                "name": "Screen Shot 2021-06-11 at 4.59.00 PM.png",
+                "modifiedDate": "2021-06-11 16:59:42.0",
+                "width": 2856,
+                "mosaic": false,
+                "downloadUrl": "https://content.instructables.com/FGX/T76J/KPSCA82W/FGXT76JKPSCA82W.png",
+                "imageNotes": [],
+                "id": "FGXT76JKPSCA82W",
+                "height": 1236
+            }],
+            "showUrl": "/Arduino-MM-Color-Sorter/step1/How-to-Sense-Color/",
+            "id": "S3GN1G2KPQWTOYC",
+            "title": "How to Sense Color",
+            "body": "<p>Part of what intrigued me about this concept was that the limited assortment of components I had to work with didn\u2019t include a camera or color sensor, so I would have to devising my own system for sensing color.<\/p>\n<p>On its most basic level, any type of sensor that can distinguish color is just measuring the relative amounts of different wavelengths of light. One of the components I did have at my disposal was a photo-resistor; a resistor that changes resistance based on the intensity of the light it is exposed to. I figured that if I could isolate an m&amp;m in a dark, controlled environment and then use an RGB LED to shine multiple wavelengths of light on it, I could use the photo-resistor to measure the intensity of each reflection, and these values could then be used to distinguish colors.<\/p>\n<p>This is the setup that I implemented, and it worked very effectively. The next step shows the mechanics and orientation of the sensing setup, and the code is detailed later, but I wanted to briefly comment on this system, as it is something that could be further developed in another project.<\/p>\n<p>The code that I wrote for the sensing operation basically just shines the LED at full brightness displaying first red, then green, then blue light, and takes a voltage reading from the photo-resistor during each flash. These values are simply stored as references for each color and then subsequent m&amp;ms are tested in the same way and their values are compared to the references. In other words, the machine just matches responses to references. It cannot, independent of the references, determine the color of a given m&amp;m. In order to create a setup\u2014using photo-resistors\u2014that could detect the RGB composition of a sample, you would have to take into account the variable luminosity of the LED at different wavelengths, as well as the variable response of the photo-resistor to different wavelengths. You would also need to have references for a white and black sample to determine the bounds of the photo-resistor response. This is something I would love to dive into in a further project. @fjordcarver has made some great progress in <a href=\"https://www.instructables.com/Using-an-RGB-LED-to-Detect-Colours/\" rel=\"noopener noreferrer\">his Instructable<\/a> where he explains this process in more detail, and I also think there is potential for using multiple photo-resistors with colored films as an alternative to the LED method. Let me know if you do anything with this concept!<\/p>",
+            "url": "https://www.instructables.com/Arduino-MM-Color-Sorter/step1/How-to-Sense-Color/"
+        },
+        {
+            "stepIndex": 2,
+            "wordCount": 457,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screen Shot 2021-05-12 at 10.22.59 AM.png",
+                    "modifiedDate": "2021-06-11 14:22:49.0",
+                    "width": 1642,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FWZ/55TY/KPSCA1W5/FWZ55TYKPSCA1W5.png",
+                    "imageNotes": [
+                        {
+                            "top": 0.8217821782178217,
+                            "left": 0.779296875,
+                            "author": "Jackofalltrades_",
+                            "width": 0.0537109375,
+                            "noteID": "NMW0LPRKPSCA1ZQ",
+                            "text": "Primary Mechanism Exploded",
+                            "height": 0.08250825082508251
+                        },
+                        {
+                            "top": 0.5643564356435643,
+                            "left": 0.15625,
+                            "author": "Jackofalltrades_",
+                            "width": 0.048828125,
+                            "noteID": "NRUXYCKKPSCA3D8",
+                            "text": "sensor housing",
+                            "height": 0.08250825082508251
+                        },
+                        {
+                            "top": 0.5181518151815182,
+                            "left": 0.4453125,
+                            "author": "Jackofalltrades_",
+                            "width": 0.048828125,
+                            "noteID": "N0MYRGSKPSCA3DA",
+                            "text": "central sensing compartment",
+                            "height": 0.08250825082508251
+                        },
+                        {
+                            "top": 0.35973597359735976,
+                            "left": 0.5712890625,
+                            "author": "Jackofalltrades_",
+                            "width": 0.048828125,
+                            "noteID": "NQ58V7PKPSCA3DD",
+                            "text": "upper disk",
+                            "height": 0.08250825082508251
+                        },
+                        {
+                            "top": 0.7392739273927392,
+                            "left": 0.572265625,
+                            "author": "Jackofalltrades_",
+                            "width": 0.048828125,
+                            "noteID": "N5K5AJ6KPSCA3DF",
+                            "text": "lower disk",
+                            "height": 0.08250825082508251
+                        },
+                        {
+                            "top": 0.13366336633663367,
+                            "left": 0.478515625,
+                            "author": "Jackofalltrades_",
+                            "width": 0.048828125,
+                            "noteID": "N1OCUORKPSCA3DJ",
+                            "text": "center pin",
+                            "height": 0.08250825082508251
+                        }
+                    ],
+                    "id": "FWZ55TYKPSCA1W5",
+                    "height": 972
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screen Shot 2021-05-12 at 12.54.46 PM.png",
+                    "modifiedDate": "2021-06-12 09:43:38.0",
+                    "width": 2428,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FGJ/80PI/KPTRPTCR/FGJ80PIKPTRPTCR.png",
+                    "imageNotes": [],
+                    "id": "FGJ80PIKPTRPTCR",
+                    "height": 1550
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screen Shot 2021-05-12 at 12.54.11 PM.png",
+                    "modifiedDate": "2021-06-11 14:22:54.0",
+                    "width": 1742,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FTD/H7W6/KPSCA1W7/FTDH7W6KPSCA1W7.png",
+                    "imageNotes": [{
+                        "top": 0.722495894909688,
+                        "left": 0.535632183908046,
+                        "author": "Jackofalltrades_",
+                        "width": 0.05747126436781609,
+                        "noteID": "N8Y9HT3KPSCA3J5",
+                        "text": "Primary Mechanism with m&amp;m in the chamber",
+                        "height": 0.08210180623973727
+                    }],
+                    "id": "FTDH7W6KPSCA1W7",
+                    "height": 1220
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screen Shot 2021-05-12 at 8.12.49 AM.png",
+                    "modifiedDate": "2021-06-11 14:22:18.0",
+                    "width": 1710,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FGZ/B6FJ/KPSCA1VL/FGZB6FJKPSCA1VL.png",
+                    "imageNotes": [{
+                        "top": 0.5718608169440242,
+                        "left": 0.5341796875,
+                        "author": "Jackofalltrades_",
+                        "width": 0.048828125,
+                        "noteID": "N2WLAVNKPSCA20V",
+                        "text": "Central Sensing Compartment",
+                        "height": 0.07564296520423601
+                    }],
+                    "id": "FGZB6FJKPSCA1VL",
+                    "height": 1104
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screen Shot 2021-05-12 at 10.14.48 AM.png",
+                    "modifiedDate": "2021-06-11 14:22:47.0",
+                    "width": 1350,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FH1/DC53/KPSCA1W3/FH1DC53KPSCA1W3.png",
+                    "imageNotes": [{
+                        "top": 0.7569786535303776,
+                        "left": 0.6907114624505929,
+                        "author": "Jackofalltrades_",
+                        "width": 0.06521739130434782,
+                        "noteID": "NS0SJSQKPSCA24E",
+                        "text": "rotator assembly",
+                        "height": 0.09852216748768473
+                    }],
+                    "id": "FH1DC53KPSCA1W3",
+                    "height": 812
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screen Shot 2021-05-12 at 8.31.28 AM.png",
+                    "modifiedDate": "2021-06-11 14:22:40.0",
+                    "width": 1358,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FV5/NKD5/KPSCA1VU/FV5NKD5KPSCA1VU.png",
+                    "imageNotes": [{
+                        "top": 0.7980295566502463,
+                        "left": 0.6662606577344702,
+                        "author": "Jackofalltrades_",
+                        "width": 0.05602923264311815,
+                        "noteID": "N0DUNLOKPSCA2BK",
+                        "text": "sensor housing",
+                        "height": 0.0755336617405583
+                    }],
+                    "id": "FV5NKD5KPSCA1VU",
+                    "height": 1008
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screen Shot 2021-05-12 at 8.13.09 AM.png",
+                    "modifiedDate": "2021-06-11 14:22:20.0",
+                    "width": 1434,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FR8/VJ9R/KPSCA1VM/FR8VJ9RKPSCA1VM.png",
+                    "imageNotes": [{
+                        "top": 0.49921011058451814,
+                        "left": 0.3798828125,
+                        "author": "Jackofalltrades_",
+                        "width": 0.048828125,
+                        "noteID": "N5FC4QPKPSCA2H4",
+                        "text": "LED housing in back of chamber",
+                        "height": 0.07898894154818326
+                    }],
+                    "id": "FR8VJ9RKPSCA1VM",
+                    "height": 886
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screen Shot 2021-05-12 at 8.26.13 AM.png",
+                    "modifiedDate": "2021-06-11 14:22:33.0",
+                    "width": 1366,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FJF/E8KS/KPSCA1VQ/FJFE8KSKPSCA1VQ.png",
+                    "imageNotes": [
+                        {
+                            "top": 0.05555555555555555,
+                            "left": 0.10952902519167579,
+                            "author": "Jackofalltrades_",
+                            "width": 0.8225629791894852,
+                            "noteID": "NIXDSMCKPSCA2FQ",
+                            "text": "top layer piece",
+                            "height": 0.8738738738738738
+                        },
+                        {
+                            "top": 0.36036036036036034,
+                            "left": 0.447973713033954,
+                            "author": "Jackofalltrades_",
+                            "width": 0.1248630887185104,
+                            "noteID": "N55NFFBKPSCA2FT",
+                            "text": "stepper motor housing",
+                            "height": 0.11711711711711711
+                        },
+                        {
+                            "top": 0.0960960960960961,
+                            "left": 0.27710843373493976,
+                            "author": "Jackofalltrades_",
+                            "width": 0.054764512595837894,
+                            "noteID": "N5DGJQGKPSCA2FW",
+                            "text": "limit switch mount",
+                            "height": 0.07507507507507508
+                        },
+                        {
+                            "top": 0.48348348348348347,
+                            "left": 0.696604600219058,
+                            "author": "Jackofalltrades_",
+                            "width": 0.054764512595837894,
+                            "noteID": "N69G57JKPSCA2FX",
+                            "text": "loading site",
+                            "height": 0.07507507507507508
+                        }
+                    ],
+                    "id": "FJFE8KSKPSCA1VQ",
+                    "height": 996
+                }
+            ],
+            "showUrl": "/Arduino-MM-Color-Sorter/step2/Design-Primary-Mechanism/",
+            "id": "SWUA2N4KPQWTP9L",
+            "title": "Design: Primary Mechanism",
+            "body": "<p>Alright, I\u2019m a mechanical engineering student so this is probably my favorite part of the design. I designed this machine to be compact and vertically oriented for the visual effect of the unsorted m&amp;m\u2019s gradually sifting down into the colored bins below. With this design, each m&amp;m has to be singled out from the upper reservoir, placed into the dark sensing chamber, the chamber has to be shut, and then the m&amp;m must be dispensed from the chamber and directed into one of the six color bins. The fun of it, in my opinion, is that nearly this entire process is accomplished with only one moving part.<\/p>\n<p>I\u2019ll attempt to explain, but it\u2019s easier to just take a look at the pieces and visualize it. The upper disk, lower disk, and center pin connect to form a rotator that spins within the central sensing compartment piece. The central sensing compartment has a chamber that, when an m&amp;m is dropped in the top, funnels it into a controlled position where it can be viewed from the side by the LED and the photo-resistor housed in the sensor housing. The central sensing compartment is stationary, and the rotator is driven from above by a stepper motor mounted in the piece labeled \u201ctop layer.\u201d The top layer also serves as the base of the m&amp;m reservoir and houses a limit switch that rides up against a cam on the upper disk.<\/p>\n<p>The sequence starts with the upper disk oriented with the hole 90 degrees counterclockwise from the sensing compartment. At this loading position the upper disk selects an m&amp;m from the reservoir and, rotating clockwise, drops it into the sensing chamber. By rotating 90 degrees more, the chamber is closed on top and bottom, and the sensing operation can be performed in a controlled, dark, environment. Then the rotator turns 180 degrees to return to the loading position and, depending on the direction in which it rotates to get there (clockwise or counterclockwise), the identified m&amp;m will meet one of the two ramps on the lower disk, directing it in one of two directions out of the chamber. In this way the rotator selects the m&amp;m, isolates it for sensing, and sorts it into one of two groups as it selects another. The only remaining action is to further sort from two groups into six groups, which is accomplished by the Secondary Mechanism.<\/p>\n<p>The limit switch and the cam on the upper disk are used to zero the position of the rotator, since the small stepper motor has no feedback and is prone to skipping steps. Additionally, a white LED is mounted in the back of the sensing chamber to aid in detecting if an m&amp;m has been successfully loaded.<\/p>",
+            "url": "https://www.instructables.com/Arduino-MM-Color-Sorter/step2/Design-Primary-Mechanism/"
+        },
+        {
+            "stepIndex": 3,
+            "wordCount": 193,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screen Shot 2021-05-12 at 1.40.56 PM.png",
+                    "modifiedDate": "2021-06-11 14:20:06.0",
+                    "width": 2218,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FOL/CJO2/KPSCA1UH/FOLCJO2KPSCA1UH.png",
+                    "imageNotes": [{
+                        "top": 0.7980295566502463,
+                        "left": 0.7459514170040485,
+                        "author": "Jackofalltrades_",
+                        "width": 0.05060728744939271,
+                        "noteID": "NU1XWDHKPSCA5VU",
+                        "text": "secondary mechanism assembled",
+                        "height": 0.08210180623973727
+                    }],
+                    "id": "FOLCJO2KPSCA1UH",
+                    "height": 1366
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screen Shot 2021-05-12 at 8.28.22 AM.png",
+                    "modifiedDate": "2021-06-11 14:22:35.0",
+                    "width": 1420,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FJF/GSWZ/KPSCA1VR/FJFGSWZKPSCA1VR.png",
+                    "imageNotes": [{
+                        "top": 0.8275862068965517,
+                        "left": 0.70509977827051,
+                        "author": "Jackofalltrades_",
+                        "width": 0.05543237250554324,
+                        "noteID": "NS0YAKIKPSCA5XK",
+                        "text": "secondary funnel",
+                        "height": 0.08210180623973727
+                    }],
+                    "id": "FJFGSWZKPSCA1VR",
+                    "height": 958
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "unnamed.png",
+                    "modifiedDate": "2021-06-11 14:37:24.0",
+                    "width": 512,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FQ2/5OK0/KPSCA2LY/FQ25OK0KPSCA2LY.png",
+                    "imageNotes": [{
+                        "top": 0.7298136645962733,
+                        "left": 0.689453125,
+                        "author": "Jackofalltrades_",
+                        "width": 0.09765625,
+                        "noteID": "NZ2PJT2KPSCA5ZA",
+                        "text": "final divider",
+                        "height": 0.15527950310559005
+                    }],
+                    "id": "FQ25OK0KPSCA2LY",
+                    "height": 322
+                }
+            ],
+            "showUrl": "/Arduino-MM-Color-Sorter/step3/Design-Secondary-Mechanism/",
+            "id": "S75YHXLKPQWTPAH",
+            "title": "Design: Secondary Mechanism",
+            "body": "<p>With the identified m&amp;ms sorted into two color groups, the Secondary Mechanism further sorts each group into three colors. The mechanism consists of two ramps that funnel the dispensed m&amp;m into one of two locations on opposite sides of a downward facing servo motor. The servo motor rotates the final divider, which sits above a jar with dividers sectioning it into six 60 degree compartments. Depending on its position, the final divider will direct the m&amp;m either straight down, 60 degrees clockwise, or 60 degrees counter-clockwise to land in the appropriate compartment.<\/p>\n<p>While I was happy with the simplicity and effectiveness of this design, the final divider was modeled to be a bit too shallow. This meant that when rotated to direct an m&amp;m clockwise or counter-clockwise, there was not a lot of clearance and the m&amp;m would occasionally get stuck and not slide through the part. Then, when the divider returned to the middle position, the m&amp;m would fall into the wrong bin. This was a relatively infrequent problem, but it ended up being the only reason for occasional mis-sorts. A redesign of the final divider could fix the issue pretty effectively.<\/p>",
+            "url": "https://www.instructables.com/Arduino-MM-Color-Sorter/step3/Design-Secondary-Mechanism/"
+        },
+        {
+            "stepIndex": 4,
+            "wordCount": 145,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screen Shot 2021-06-11 at 4.53.28 PM.png",
+                    "modifiedDate": "2021-06-11 17:05:33.0",
+                    "width": 2784,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F3X/0A01/KPSCA8CJ/F3X0A01KPSCA8CJ.png",
+                    "imageNotes": [
+                        {
+                            "top": 0.5017241379310344,
+                            "left": 0.515625,
+                            "author": "Jackofalltrades_",
+                            "width": 0.048828125,
+                            "noteID": "N3EFOXGKPSCAGE5",
+                            "text": "jar divider pieces 1 and 2 holding plexiglass in place",
+                            "height": 0.08620689655172414
+                        },
+                        {
+                            "top": 0.7086206896551724,
+                            "left": 0.8076171875,
+                            "author": "Jackofalltrades_",
+                            "width": 0.048828125,
+                            "noteID": "NOTBSN5KPSCAGEG",
+                            "text": "water bottle for reservoir",
+                            "height": 0.08620689655172414
+                        }
+                    ],
+                    "id": "F3X0A01KPSCA8CJ",
+                    "height": 1578
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screen Shot 2021-05-12 at 9.59.44 AM.png",
+                    "modifiedDate": "2021-06-11 14:22:43.0",
+                    "width": 1852,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F52/IMLR/KPSCA1VW/F52IMLRKPSCA1VW.png",
+                    "imageNotes": [{
+                        "top": 0.6075533661740559,
+                        "left": 0.6653543307086615,
+                        "author": "Jackofalltrades_",
+                        "width": 0.04921259842519685,
+                        "noteID": "N25ITJRKPSCAGGX",
+                        "text": "funnel cap",
+                        "height": 0.08210180623973727
+                    }],
+                    "id": "F52IMLRKPSCA1VW",
+                    "height": 1110
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screen Shot 2021-05-12 at 8.30.12 AM.png",
+                    "modifiedDate": "2021-06-11 14:22:37.0",
+                    "width": 1726,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FR4/5LYN/KPSCA1VS/FR45LYNKPSCA1VS.png",
+                    "imageNotes": [{
+                        "top": 0.7491749174917491,
+                        "left": 0.7919921875,
+                        "author": "Jackofalltrades_",
+                        "width": 0.048828125,
+                        "noteID": "ND35SOFKPSCAGJV",
+                        "text": "jar lid attachment",
+                        "height": 0.08250825082508251
+                    }],
+                    "id": "FR45LYNKPSCA1VS",
+                    "height": 1022
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screen Shot 2021-05-12 at 10.11.04 AM.png",
+                    "modifiedDate": "2021-06-11 14:22:45.0",
+                    "width": 1690,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FH9/AC04/KPSCA1W2/FH9AC04KPSCA1W2.png",
+                    "imageNotes": [{
+                        "top": 0.7833935018050542,
+                        "left": 0.7744140625,
+                        "author": "Jackofalltrades_",
+                        "width": 0.048828125,
+                        "noteID": "NYHGI1UKPSCAGMH",
+                        "text": "limit switch holder",
+                        "height": 0.09025270758122744
+                    }],
+                    "id": "FH9AC04KPSCA1W2",
+                    "height": 914
+                }
+            ],
+            "showUrl": "/Arduino-MM-Color-Sorter/step4/Design-Other-Components/",
+            "id": "SBI99C3KPQWTPAZ",
+            "title": "Design: Other Components",
+            "body": "<p>The m&amp;m reservoir is made from the bottom of a SmartWater water bottle, and I modeled the top portion of the machine to fit it snugly. This includes a funnel piece that fits on top of the stepper motor and directs m&amp;ms towards the loading site.<\/p>\n<p>As I was developing the machine, I noticed that the assembly fit nicely on the top of the jam jar that I was using to store my test m&amp;ms. I decided to lean into that idea, and I designed a lid that would allow the whole machine to screw onto the top of the jam jar (brand: <em>Bonne Mamon<\/em>). I made some clear dividers for the jar by scoring and snapping some 0.8mm plexiglass. These pieces were just held in place with two basic 3D printed parts, and the process of sizing and fitting the dividers was pretty trial-and-error.<\/p>",
+            "url": "https://www.instructables.com/Arduino-MM-Color-Sorter/step4/Design-Other-Components/"
+        },
+        {
+            "stepIndex": 5,
+            "wordCount": 355,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screen Shot 2021-05-12 at 1.43.45 PM.png",
+                    "modifiedDate": "2021-06-11 14:20:22.0",
+                    "width": 1002,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FVJ/GOBD/KPSCA1UI/FVJGOBDKPSCA1UI.png",
+                    "imageNotes": [],
+                    "id": "FVJGOBDKPSCA1UI",
+                    "height": 1268
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screen Shot 2021-06-11 at 5.09.09 PM.png",
+                    "modifiedDate": "2021-06-11 17:10:02.0",
+                    "width": 2848,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FIS/RDID/KPSCA8FB/FISRDIDKPSCA8FB.png",
+                    "imageNotes": [],
+                    "id": "FISRDIDKPSCA8FB",
+                    "height": 1598
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screen Shot 2021-05-12 at 12.54.46 PM.png",
+                    "modifiedDate": "2021-06-11 14:23:03.0",
+                    "width": 2428,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FNR/YXK0/KPSCA1WC/FNRYXK0KPSCA1WC.png",
+                    "imageNotes": [{
+                        "top": 0.7422003284072249,
+                        "left": 0.69916142557652,
+                        "author": "Jackofalltrades_",
+                        "width": 0.05241090146750524,
+                        "noteID": "NZ13QYKKPSCAGSX",
+                        "text": "central sensing compartment and rotator assembly",
+                        "height": 0.08210180623973727
+                    }],
+                    "id": "FNRYXK0KPSCA1WC",
+                    "height": 1550
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screen Shot 2021-05-12 at 12.55.33 PM.png",
+                    "modifiedDate": "2021-06-11 14:23:18.0",
+                    "width": 2638,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FTI/JJJ7/KPSCA1WE/FTIJJJ7KPSCA1WE.png",
+                    "imageNotes": [{
+                        "top": 0.8189368770764119,
+                        "left": 0.6826171875,
+                        "author": "Jackofalltrades_",
+                        "width": 0.048828125,
+                        "noteID": "N3TY5VNKPSCAGY8",
+                        "text": "stepper motor mounted in top layer",
+                        "height": 0.08305647840531562
+                    }],
+                    "id": "FTIJJJ7KPSCA1WE",
+                    "height": 1550
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screen Shot 2021-05-12 at 12.55.55 PM.png",
+                    "modifiedDate": "2021-06-11 14:23:33.0",
+                    "width": 2598,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F86/1E30/KPSCA1WJ/F861E30KPSCA1WJ.png",
+                    "imageNotes": [{
+                        "top": 0.3257042253521127,
+                        "left": 0.2666015625,
+                        "author": "Jackofalltrades_",
+                        "width": 0.048828125,
+                        "noteID": "NLVITTVKPSCAH7C",
+                        "text": "limit switch mounted using 2 screws and limit switch holder",
+                        "height": 0.0880281690140845
+                    }],
+                    "id": "F861E30KPSCA1WJ",
+                    "height": 1442
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screen Shot 2021-05-12 at 1.59.37 PM.png",
+                    "modifiedDate": "2021-06-11 14:21:09.0",
+                    "width": 2034,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F1U/H17N/KPSCA1UR/F1UH17NKPSCA1UR.png",
+                    "imageNotes": [{
+                        "top": 0.5057471264367817,
+                        "left": 0.5507726269315674,
+                        "author": "Jackofalltrades_",
+                        "width": 0.05518763796909492,
+                        "noteID": "NKEUH4LKPSCAH9V",
+                        "text": "RGB LED",
+                        "height": 0.08210180623973727
+                    }],
+                    "id": "F1UH17NKPSCA1UR",
+                    "height": 1366
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screen Shot 2021-06-11 at 4.52.51 PM.png",
+                    "modifiedDate": "2021-06-11 17:03:18.0",
+                    "width": 2788,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FL2/1MD1/KPSCA8A6/FL21MD1KPSCA8A6.png",
+                    "imageNotes": [{
+                        "top": 0.38250428816466553,
+                        "left": 0.66015625,
+                        "author": "Jackofalltrades_",
+                        "width": 0.048828125,
+                        "noteID": "NT8KVC5KPSCAHD1",
+                        "text": "sensor housing inserted into assembly",
+                        "height": 0.08576329331046312
+                    }],
+                    "id": "FL21MD1KPSCA8A6",
+                    "height": 1586
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screen Shot 2021-05-13 at 12.29.15 AM.png",
+                    "modifiedDate": "2021-06-11 14:45:48.0",
+                    "width": 1600,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FYV/W6PN/KPSCA2XZ/FYVW6PNKPSCA2XZ.png",
+                    "imageNotes": [{
+                        "top": 0.22280701754385965,
+                        "left": 0.5341796875,
+                        "author": "Jackofalltrades_",
+                        "width": 0.048828125,
+                        "noteID": "NLK8NN5KPSCAHJS",
+                        "text": "White LED mounted in the sensing chamber",
+                        "height": 0.08771929824561403
+                    }],
+                    "id": "FYVW6PNKPSCA2XZ",
+                    "height": 891
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screen Shot 2021-06-11 at 4.54.27 PM.png",
+                    "modifiedDate": "2021-06-11 17:01:17.0",
+                    "width": 1938,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FJO/L8FS/KPSCA88F/FJOL8FSKPSCA88F.png",
+                    "imageNotes": [{
+                        "top": 0.4154351395730706,
+                        "left": 0.570362473347548,
+                        "author": "Jackofalltrades_",
+                        "width": 0.053304904051172705,
+                        "noteID": "NEKKC3GKPSCAHMB",
+                        "text": "matte black paper insert",
+                        "height": 0.08210180623973727
+                    }],
+                    "id": "FJOL8FSKPSCA88F",
+                    "height": 1258
+                },
+                {
+                    "image": false,
+                    "embedType": "NONE",
+                    "name": "Part Drawings.pdf",
+                    "modifiedDate": "2021-06-11 16:14:28.0",
+                    "downloadUrl": "https://content.instructables.com/FMX/55TJ/KPSCA6R1/FMX55TJKPSCA6R1.pdf",
+                    "id": "FMX55TJKPSCA6R1"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F4W/DEYM/KPSCA56P/forge-derivs/d899f1301/central_compartment_v4.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "central_compartment_v4.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2021-06-11 15:40:40.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FD5/S91F/KPSCA8D2/FD5S91FKPSCA8D2.png",
+                        "imageNotes": [],
+                        "id": "FD5S91FKPSCA8D2",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "central_compartment_v4.STL",
+                    "modifiedDate": "2021-06-11 15:31:41.0",
+                    "downloadUrl": "https://content.instructables.com/F4W/DEYM/KPSCA56P/F4WDEYMKPSCA56P.stl",
+                    "id": "F4WDEYMKPSCA56P",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/F4W/DEYM/KPSCA56P/F4WDEYMKPSCA56P.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FUA/30WY/KPSCA56O/forge-derivs/3cc44d5f1/center_pin_v2.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "center_pin_v2.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2021-06-11 15:40:40.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F8G/O3CA/KPSCA5NT/F8GO3CAKPSCA5NT.png",
+                        "imageNotes": [],
+                        "id": "F8GO3CAKPSCA5NT",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "center_pin_v2.STL",
+                    "modifiedDate": "2021-06-11 15:31:40.0",
+                    "downloadUrl": "https://content.instructables.com/FUA/30WY/KPSCA56O/FUA30WYKPSCA56O.stl",
+                    "id": "FUA30WYKPSCA56O",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FUA/30WY/KPSCA56O/FUA30WYKPSCA56O.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F7Z/TQZI/KPSCA56Q/forge-derivs/264caa651/upper_disk_v3.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "upper_disk_v3.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2021-06-11 15:40:41.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FB3/AGBP/KPSCAC3Q/FB3AGBPKPSCAC3Q.png",
+                        "imageNotes": [],
+                        "id": "FB3AGBPKPSCAC3Q",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "upper_disk_v3.STL",
+                    "modifiedDate": "2021-06-11 15:31:42.0",
+                    "downloadUrl": "https://content.instructables.com/F7Z/TQZI/KPSCA56Q/F7ZTQZIKPSCA56Q.stl",
+                    "id": "F7ZTQZIKPSCA56Q",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/F7Z/TQZI/KPSCA56Q/F7ZTQZIKPSCA56Q.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F7B/JZDN/KPSCA56R/forge-derivs/8b7792f41/lower_disk_v2.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "lower_disk_v2.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2021-06-11 15:40:41.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FTQ/SZET/KPSCAJTD/FTQSZETKPSCAJTD.png",
+                        "imageNotes": [],
+                        "id": "FTQSZETKPSCAJTD",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "lower_disk_v2.STL",
+                    "modifiedDate": "2021-06-11 15:31:42.0",
+                    "downloadUrl": "https://content.instructables.com/F7B/JZDN/KPSCA56R/F7BJZDNKPSCA56R.stl",
+                    "id": "F7BJZDNKPSCA56R",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/F7B/JZDN/KPSCA56R/F7BJZDNKPSCA56R.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FRK/3EYW/KPSCA56S/forge-derivs/6506d7001/sensor_housing_v2.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "sensor_housing_v2.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2021-06-11 15:40:41.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FMD/N8XH/KPSCAC3S/FMDN8XHKPSCAC3S.png",
+                        "imageNotes": [],
+                        "id": "FMDN8XHKPSCAC3S",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "sensor_housing_v2.STL",
+                    "modifiedDate": "2021-06-11 15:31:42.0",
+                    "downloadUrl": "https://content.instructables.com/FRK/3EYW/KPSCA56S/FRK3EYWKPSCA56S.stl",
+                    "id": "FRK3EYWKPSCA56S",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FRK/3EYW/KPSCA56S/FRK3EYWKPSCA56S.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FO7/NMHA/KPSCA56T/forge-derivs/fb76ffa01/top_layer_v5.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "top_layer_v5.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2021-06-11 15:40:40.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F7H/KRM1/KPSCA5NW/F7HKRM1KPSCA5NW.png",
+                        "imageNotes": [],
+                        "id": "F7HKRM1KPSCA5NW",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "top_layer_v5.STL",
+                    "modifiedDate": "2021-06-11 15:31:43.0",
+                    "downloadUrl": "https://content.instructables.com/FO7/NMHA/KPSCA56T/FO7NMHAKPSCA56T.stl",
+                    "id": "FO7NMHAKPSCA56T",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FO7/NMHA/KPSCA56T/FO7NMHAKPSCA56T.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FSD/BMOX/KPSCA58C/forge-derivs/ac68da6f1/funnel_cap_v3.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "funnel_cap_v3.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2021-06-11 15:40:40.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FLG/9SGY/KPSCAJTC/FLG9SGYKPSCAJTC.png",
+                        "imageNotes": [],
+                        "id": "FLG9SGYKPSCAJTC",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "funnel_cap_v3.STL",
+                    "modifiedDate": "2021-06-11 15:32:01.0",
+                    "downloadUrl": "https://content.instructables.com/FSD/BMOX/KPSCA58C/FSDBMOXKPSCA58C.stl",
+                    "id": "FSDBMOXKPSCA58C",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FSD/BMOX/KPSCA58C/FSDBMOXKPSCA58C.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FOK/8ULT/KPSCA5ET/forge-derivs/a27fb7c61/limit_switch_holder_v1.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "limit_switch_holder_v1.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2021-06-11 15:40:40.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FM0/YUNK/KPSCACYS/FM0YUNKKPSCACYS.png",
+                        "imageNotes": [],
+                        "id": "FM0YUNKKPSCACYS",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "limit_switch_holder_v1.STL",
+                    "modifiedDate": "2021-06-11 15:33:43.0",
+                    "downloadUrl": "https://content.instructables.com/FOK/8ULT/KPSCA5ET/FOK8ULTKPSCA5ET.stl",
+                    "id": "FOK8ULTKPSCA5ET",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FOK/8ULT/KPSCA5ET/FOK8ULTKPSCA5ET.stl",
+                    "embedHost": "instructables.com"
+                }
+            ],
+            "showUrl": "/Arduino-MM-Color-Sorter/step5/Assembly-Part-1/",
+            "id": "S0KO8Q7KPQWTPBG",
+            "title": "Assembly Part 1",
+            "body": "<p>I modeled all of these parts in SolidWorks and printed them in PLA at 0.28mm layer height on my Ender 3 Pro. I modeled nearly everything to be pressure fit with the components I had, so it is possible that some of the holes and openings on these models may have to be resized if you are working with slightly different components or print settings. In these sections I have included the STL models and technical drawings for all the parts.<\/p>\n<p><strong>Central Sensing Compartment<\/strong> \u2013 A white LED is glued into the back of the sensing chamber using hot glue, being careful to say clear of the bottom surface of the part. All the pieces in the Primary assembly are printed in black to minimize reflection, and I also glued in some matte-black construction paper as shown to further minimize reflection within the sensing area. I am not sure if this had a significant effect on sensor accuracy, but I assume it helped a tiny bit. This could also be accomplished by sanding the area to a matte finish or using a matte printer filament.<\/p>\n<p><strong>Sensor Housing <\/strong>\u2013 The RGB LED and the photo-resistor are hot glued into the sensor housing piece as shown, which then snaps into the side of the central sensing compartment.<\/p>\n<p><strong>Rotator<\/strong> \u2013 The rotator is printed in 3 parts (could be printed in two if you have good print settings). These parts fit together snugly but I also drove in a small screw from the bottom of the lower disk into the center pin for good measure. The disks of the rotator are assembled sandwiching the central sensing compartment as shown.<\/p>\n<p><strong>Top Layer and Funnel<\/strong> \u2013 The stepper motor snaps into the top layer facing downwards. The limit switch is fixed on the side of the top layer with two screws that thread through the slots, through holes in the limit switch, and into a small 3D printed part labeled \u201climit switch holder.\u201d The slots enable the limit switch to be adjusted for optimal contact with the cam. The funnel piece also fits snugly on top of the stepper motor.<\/p>",
+            "url": "https://www.instructables.com/Arduino-MM-Color-Sorter/step5/Assembly-Part-1/"
+        },
+        {
+            "stepIndex": 6,
+            "wordCount": 368,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screen Shot 2021-05-12 at 3.49.12 PM.png",
+                    "modifiedDate": "2021-06-11 14:21:40.0",
+                    "width": 1108,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FR4/34SX/KPSCA1V8/FR434SXKPSCA1V8.png",
+                    "imageNotes": [],
+                    "id": "FR434SXKPSCA1V8",
+                    "height": 1614
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screen Shot 2021-05-12 at 8.12.23 PM.png",
+                    "modifiedDate": "2021-06-11 14:22:16.0",
+                    "width": 1138,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F40/CBYM/KPSCA1VK/F40CBYMKPSCA1VK.png",
+                    "imageNotes": [],
+                    "id": "F40CBYMKPSCA1VK",
+                    "height": 1144
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screen Shot 2021-05-12 at 1.39.55 PM.png",
+                    "modifiedDate": "2021-06-11 14:19:37.0",
+                    "width": 2356,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F4V/QOON/KPSCA1UD/F4VQOONKPSCA1UD.png",
+                    "imageNotes": [{
+                        "top": 0.3793103448275862,
+                        "left": 0.5627615062761506,
+                        "author": "Jackofalltrades_",
+                        "width": 0.08158995815899582,
+                        "noteID": "NH7N7O8KPSCAHU8",
+                        "text": "servo, secondary funnel, and final divider assembled",
+                        "height": 0.10344827586206896
+                    }],
+                    "id": "F4VQOONKPSCA1UD",
+                    "height": 1500
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screen Shot 2021-05-12 at 2.06.04 PM.png",
+                    "modifiedDate": "2021-06-11 14:21:29.0",
+                    "width": 2012,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FYY/K4RX/KPSCA1V2/FYYK4RXKPSCA1V2.png",
+                    "imageNotes": [{
+                        "top": 0.4269293924466338,
+                        "left": 0.5075187969924813,
+                        "author": "Jackofalltrades_",
+                        "width": 0.06265664160401002,
+                        "noteID": "NWSKTI7KPSCAHXG",
+                        "text": "servo attachment arm in the base of the final divider piece",
+                        "height": 0.08210180623973727
+                    }],
+                    "id": "FYYK4RXKPSCA1V2",
+                    "height": 1534
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screen Shot 2021-05-12 at 1.40.19 PM.png",
+                    "modifiedDate": "2021-06-11 14:19:53.0",
+                    "width": 2346,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FI0/9W0T/KPSCA1UF/FI09W0TKPSCA1UF.png",
+                    "imageNotes": [],
+                    "id": "FI09W0TKPSCA1UF",
+                    "height": 1522
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screen Shot 2021-05-12 at 1.57.36 PM.png",
+                    "modifiedDate": "2021-06-11 14:20:46.0",
+                    "width": 1686,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F5H/0MKC/KPSCA1UN/F5H0MKCKPSCA1UN.png",
+                    "imageNotes": [{
+                        "top": 0.40229885057471265,
+                        "left": 0.6561085972850679,
+                        "author": "Jackofalltrades_",
+                        "width": 0.07541478129713423,
+                        "noteID": "NPEOD31KPSCAI92",
+                        "text": "assembly with spacers",
+                        "height": 0.08210180623973727
+                    }],
+                    "id": "F5H0MKCKPSCA1UN",
+                    "height": 1548
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screen Shot 2021-05-12 at 1.56.53 PM.png",
+                    "modifiedDate": "2021-06-11 14:20:27.0",
+                    "width": 1728,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FK4/OR8Z/KPSCA1UJ/FK4OR8ZKPSCA1UJ.png",
+                    "imageNotes": [],
+                    "id": "FK4OR8ZKPSCA1UJ",
+                    "height": 1562
+                },
+                {
+                    "image": false,
+                    "embedType": "NONE",
+                    "name": "FULL_ASSEMBLY_DRAWING.pdf",
+                    "modifiedDate": "2021-06-11 16:09:35.0",
+                    "downloadUrl": "https://content.instructables.com/FRF/NF6N/KPSCA6BC/FRFNF6NKPSCA6BC.pdf",
+                    "id": "FRFNF6NKPSCA6BC"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F0Q/RPMN/KPSCA5D0/forge-derivs/793567191/secondary_funnel_v3.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "secondary_funnel_v3.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2021-06-11 15:40:40.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F4P/0IFY/KPSCA8D3/F4P0IFYKPSCA8D3.png",
+                        "imageNotes": [],
+                        "id": "F4P0IFYKPSCA8D3",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "secondary_funnel_v3.STL",
+                    "modifiedDate": "2021-06-11 15:33:26.0",
+                    "downloadUrl": "https://content.instructables.com/F0Q/RPMN/KPSCA5D0/F0QRPMNKPSCA5D0.stl",
+                    "id": "F0QRPMNKPSCA5D0",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/F0Q/RPMN/KPSCA5D0/F0QRPMNKPSCA5D0.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FM6/AX16/KPSCA5D1/forge-derivs/df3e16af1/final_divider_v1.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "final_divider_v1.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2021-06-11 15:40:40.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F93/KMC6/KPSCA5NV/F93KMC6KPSCA5NV.png",
+                        "imageNotes": [],
+                        "id": "F93KMC6KPSCA5NV",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "final_divider_v1.STL",
+                    "modifiedDate": "2021-06-11 15:33:27.0",
+                    "downloadUrl": "https://content.instructables.com/FM6/AX16/KPSCA5D1/FM6AX16KPSCA5D1.stl",
+                    "id": "FM6AX16KPSCA5D1",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FM6/AX16/KPSCA5D1/FM6AX16KPSCA5D1.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F34/STTG/KPSCA5D2/forge-derivs/5c7525631/lid_v2.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "lid_v2.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2021-06-11 15:40:40.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FKL/FX5W/KPSCA5NX/FKLFX5WKPSCA5NX.png",
+                        "imageNotes": [],
+                        "id": "FKLFX5WKPSCA5NX",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "lid_v2.STL",
+                    "modifiedDate": "2021-06-11 15:33:27.0",
+                    "downloadUrl": "https://content.instructables.com/F34/STTG/KPSCA5D2/F34STTGKPSCA5D2.stl",
+                    "id": "F34STTGKPSCA5D2",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/F34/STTG/KPSCA5D2/F34STTGKPSCA5D2.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FU9/UOUA/KPSCA5D3/forge-derivs/7c32ae091/jar-divider_1.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "jar-divider_1.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2021-06-11 15:40:40.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FE0/X9IA/KPSCA8D1/FE0X9IAKPSCA8D1.png",
+                        "imageNotes": [],
+                        "id": "FE0X9IAKPSCA8D1",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "jar-divider_1.STL",
+                    "modifiedDate": "2021-06-11 15:33:28.0",
+                    "downloadUrl": "https://content.instructables.com/FU9/UOUA/KPSCA5D3/FU9UOUAKPSCA5D3.stl",
+                    "id": "FU9UOUAKPSCA5D3",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FU9/UOUA/KPSCA5D3/FU9UOUAKPSCA5D3.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FWA/WC3C/KPSCA5D4/forge-derivs/b519e10b1/jar-divider_2.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "jar-divider_2.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2021-06-11 15:40:40.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FF7/4X23/KPSCA5NU/FF74X23KPSCA5NU.png",
+                        "imageNotes": [],
+                        "id": "FF74X23KPSCA5NU",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "jar-divider_2.STL",
+                    "modifiedDate": "2021-06-11 15:33:28.0",
+                    "downloadUrl": "https://content.instructables.com/FWA/WC3C/KPSCA5D4/FWAWC3CKPSCA5D4.stl",
+                    "id": "FWAWC3CKPSCA5D4",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FWA/WC3C/KPSCA5D4/FWAWC3CKPSCA5D4.stl",
+                    "embedHost": "instructables.com"
+                }
+            ],
+            "showUrl": "/Arduino-MM-Color-Sorter/step6/Assembly-Part-2/",
+            "id": "S3A5WAWKPSCA1TM",
+            "title": "Assembly Part 2",
+            "body": "<p><strong>Secondary Mechanism<\/strong> \u2013 The servo motor pressure fits into the rectangular hole in the piece labeled \u201csecondary funnel,\u201d and the final divider is attached to the servo arm. If you have worked with these little servos before you\u2019ll probably know that attaching things to them is not that easy. I modeled the final divider with a grove inside of it that fits one of the included servo arms snugly (you\u2019ll have to cut off part of the arm though). Then, I drove in the included screw to secure that arm to the servo rotor. This worked quite well and minimized space.<\/p>\n<p><strong>Full Assembly with Spacers<\/strong> \u2013 With all these components printed and mechanisms assembled, everything can now be connected using three 3\u201d 6-32 machine screws and the accompanying nuts. I printed spacers of various lengths to separate each layer of the machine, and while the full assembly drawing includes approximate spacing distances, you will probably have to determine optimal spacer lengths yourself. 3\u201d bolts were longest I had access to, so the machine was designed accordingly. If you have longer bolts, that would give you the freedom to space out the Secondary mechanism a bit more and mount it higher above the jar.<\/p>\n<p><strong>Reservoir and Jar<\/strong> \u2013 As mentioned earlier, the reservoir is just a SmartWater water bottle that I cut in half and cut a hole in the bottom of. The top layer and funnel are designed to fit it snugly. The jar is outfitted with plexiglass dividers that fit into the divider holders (3D printed). The plexiglass is 0.8mm thick and you will have to cut it to size according to your jar and the height of the mechanism when screwed on. For permanence the divider assembly can be glued into the jar, but only after you have ensured that it is oriented to line up with the mechanism when screwed on.<\/p>\n<p><strong>Note:<\/strong> aside from the Primary Mechanism being black, you could print these parts in any color. I chose to print in black and white because I liked the aesthetic of the only color on the machine being the color of the m&amp;ms. In my opinion, definitely worth the extra 20$ I spent on filament.<\/p>",
+            "url": "https://www.instructables.com/Arduino-MM-Color-Sorter/step6/Assembly-Part-2/"
+        },
+        {
+            "stepIndex": 7,
+            "wordCount": 183,
+            "files": [{
+                "image": true,
+                "embedType": "NONE",
+                "name": "Screen Shot 2021-06-11 at 2.49.49 PM.png",
+                "modifiedDate": "2021-06-11 14:50:25.0",
+                "width": 1974,
+                "mosaic": false,
+                "downloadUrl": "https://content.instructables.com/FQO/DXTK/KPSCA31G/FQODXTKKPSCA31G.png",
+                "imageNotes": [],
+                "id": "FQODXTKKPSCA31G",
+                "height": 1586
+            }],
+            "showUrl": "/Arduino-MM-Color-Sorter/step7/Wiring/",
+            "id": "S4HLECTKPQWTPBV",
+            "title": "Wiring",
+            "body": "<p>The machine is controlled with an Arduino Uno, and the wiring is pretty simple. I\u2019ve drawn up a nice wiring diagram to specify everything but there are just a few things to note.<\/p>\n<p>- Each LED, including the white LED in the back of the chamber, is wired with a 220 Ohm resistor.<\/p>\n<p>- The limit switch wired to Pin 13 uses the Arduino\u2019s internal pull-up resistor, which must be set in the Arduino Setup routine.<\/p>\n<p>- The photo-resistor is wired in a voltage divider with a 10 Kilo Ohm resistor. Analog pin A0 reads the intermediate voltage from the voltage divider.<\/p>\n<p>- Be sure to power the stepper and servo motors independently of the Arduino (ie. not downstream). Powering the Arduino via USB and powering the stepper from the Arduino\u2019s 5V output will cause problems.<\/p>\n<p>In the future I would love to get all these electronics condensed so they could be mounted on the machine and battery powered, but for this project I didn't have the time or tools to solder anything and most of the wiring was done on a breadboard.<\/p>",
+            "url": "https://www.instructables.com/Arduino-MM-Color-Sorter/step7/Wiring/"
+        },
+        {
+            "stepIndex": 8,
+            "wordCount": 350,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screen Shot 2021-06-11 at 6.00.57 PM.png",
+                    "modifiedDate": "2021-06-11 18:01:29.0",
+                    "width": 2840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FRP/IKVU/KPSCAC9S/FRPIKVUKPSCAC9S.png",
+                    "imageNotes": [],
+                    "id": "FRPIKVUKPSCAC9S",
+                    "height": 908
+                },
+                {
+                    "image": false,
+                    "embedType": "NONE",
+                    "name": "m_m_sorter_v4.ino",
+                    "modifiedDate": "2021-06-11 14:56:15.0",
+                    "downloadUrl": "https://content.instructables.com/F6S/SAQW/KPSCA3MJ/F6SSAQWKPSCA3MJ.ino",
+                    "id": "F6SSAQWKPSCA3MJ"
+                },
+                {
+                    "image": false,
+                    "embedType": "NONE",
+                    "name": "Coding Breakdown.pdf",
+                    "modifiedDate": "2021-06-11 16:12:57.0",
+                    "downloadUrl": "https://content.instructables.com/F2X/ZNI5/KPSCA6IE/F2XZNI5KPSCA6IE.pdf",
+                    "id": "F2XZNI5KPSCA6IE"
+                }
+            ],
+            "showUrl": "/Arduino-MM-Color-Sorter/step8/Code/",
+            "id": "SEHSJ9WKPQWTPCS",
+            "title": "Code",
+            "body": "<p>I have linked the full code below. It utilizes the Stepper.h and Servo.h Arduino libraries. I've also attached a more complete break down of the code from my official project report, but here is a quick summary of the sequence of events.<\/p>\n<p>The Machine starts by resetting to the zero position, and then begins loading m&amp;ms to collect initial reference values. The first six m&amp;ms that the machine tests should include one of each color (the order doesn't matter but I usually feed them in one at a time to control which colors are fed into which bins). After the first six have been tested and sorted, the rest of the m&amp;ms can be loaded.<\/p>\n<p>Each time the rotator drops an m&amp;m into the chamber and the chamber has been closed, the white LED flashes and a photo-resistor value is collected to determine if an m&amp;m is actually in the chamber. If not (ie. the upper disk failed to collect one) then the rotator will make another full rotation to try again. If there is an m&amp;m there, then the sensing procedure with the RGB LED and photo-resistor will be performed. The photo-resistor values will then be compared to the references using a least-squares approach, and a closest match will be determined. Then, depending on the result, the final divider position will be changed and the rotator will turn in the appropriate direction to dispense the m&amp;m into the corresponding compartment. The code also keeps track of how many m&amp;ms of each color have been identified, and it updates the reference value so that each reference is the average for all identified m&amp;ms of that color.<\/p>\n<p>A final routine in the main loop keeps track of how many times in a row the machine has failed to load an m&amp;m. If this number exceeds 10, then it assumes that all m&amp;ms have been sorted, and the routine prints some statistics on the run and ends the program.<\/p>\n<p>Again, the actual process is a lot more complicated than this, so see the attached code and breakdown for a more detailed description.<\/p>",
+            "url": "https://www.instructables.com/Arduino-MM-Color-Sorter/step8/Code/"
+        },
+        {
+            "stepIndex": 9,
+            "wordCount": 274,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screen Shot 2021-05-12 at 4.16.19 PM.png",
+                    "modifiedDate": "2021-06-11 14:22:09.0",
+                    "width": 1102,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FON/PSQ2/KPSCA1VH/FONPSQ2KPSCA1VH.png",
+                    "imageNotes": [],
+                    "id": "FONPSQ2KPSCA1VH",
+                    "height": 1616
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screen Shot 2021-05-12 at 4.11.57 PM.png",
+                    "modifiedDate": "2021-06-11 14:21:54.0",
+                    "width": 1068,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F8R/3FZX/KPSCA1VD/F8R3FZXKPSCA1VD.png",
+                    "imageNotes": [],
+                    "id": "F8R3FZXKPSCA1VD",
+                    "height": 1614
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screen Shot 2021-05-12 at 4.12.14 PM.png",
+                    "modifiedDate": "2021-06-11 14:22:01.0",
+                    "width": 1156,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FDI/U4WQ/KPSCA1VE/FDIU4WQKPSCA1VE.png",
+                    "imageNotes": [],
+                    "id": "FDIU4WQKPSCA1VE",
+                    "height": 1604
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screen Shot 2021-06-11 at 6.08.22 PM.png",
+                    "modifiedDate": "2021-06-11 18:08:58.0",
+                    "width": 2238,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FTK/EJQD/KPSCADVH/FTKEJQDKPSCADVH.png",
+                    "imageNotes": [],
+                    "id": "FTKEJQDKPSCADVH",
+                    "height": 1574
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screen Shot 2021-06-11 at 6.07.47 PM.png",
+                    "modifiedDate": "2021-06-11 18:08:42.0",
+                    "width": 2526,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FKQ/BCD6/KPSCADT3/FKQBCD6KPSCADT3.png",
+                    "imageNotes": [],
+                    "id": "FKQBCD6KPSCADT3",
+                    "height": 1592
+                }
+            ],
+            "showUrl": "/Arduino-MM-Color-Sorter/step9/Final-Results/",
+            "id": "SE8QK9KKPQWTPDF",
+            "title": "Final Results",
+            "body": "<p>And with that, you are now free from the painstaking task of sorting your m&amp;ms manually!<\/p>\n<p>This project was a ton of fun and was a very effective proof of concept. A full sort can handle about 150 m&amp;ms at about 10 m&amp;ms/minute (not terribly efficient, but very fun to watch). For anyone interested, my experimentation suggests that blue and orange are the most common m&amp;m colors, showing up with twice the frequency of any of the other colors. This turn out to be consistent with published data from the nearest MARS factory.<\/p>\n<p>I am really happy with the reliability, space-efficiency, and aesthetic of this design. The color identification system now works flawlessly, thanks, in large part, to the refining of reference values as m&amp;ms are collected. The only sorting errors that occur are those associated with the final divider, as discussed in step 4. In the future I would like to condense the electronics for this project so that the machine can be self-contained and possibly battery powered. It would also benefit from a redesign of the final divider and longer screws to enable the machine to sit a bit higher on the jar. Beyond that, I think there are lots of applications for this basic system of color sensing and I\u2019m looking forward to seeing if anyone applies that idea to a future project. I also think that this design could be easily modified to handle the important task of sorting skittles.<\/p>\n<p>Thank you so much for reading this Instructable! If you liked it, please vote for it in the Arduino Contest and the Colors of the Rainbow Contest! Happy making :)<\/p>",
+            "url": "https://www.instructables.com/Arduino-MM-Color-Sorter/step9/Final-Results/"
+        }
+    ],
+    "classifications": [
+        {
+            "channels": [{
+                "name": "arduino",
+                "title": "Arduino",
+                "type": "channel"
+            }],
+            "name": "circuits",
+            "title": "Circuits",
+            "type": "category"
+        },
+        {
+            "channels": [{
+                "name": "9",
+                "title": "9",
+                "type": "grade"
+            }],
+            "name": "teachers",
+            "title": "Teachers",
+            "type": "teachers"
+        },
+        {
+            "channels": [{
+                "name": "10",
+                "title": "10",
+                "type": "grade"
+            }],
+            "name": "teachers",
+            "title": "Teachers",
+            "type": "teachers"
+        },
+        {
+            "channels": [{
+                "name": "11",
+                "title": "11",
+                "type": "grade"
+            }],
+            "name": "teachers",
+            "title": "Teachers",
+            "type": "teachers"
+        },
+        {
+            "channels": [{
+                "name": "12",
+                "title": "12",
+                "type": "grade"
+            }],
+            "name": "teachers",
+            "title": "Teachers",
+            "type": "teachers"
+        },
+        {
+            "channels": [{
+                "name": "coding",
+                "title": "Coding",
+                "type": "subject"
+            }],
+            "name": "teachers",
+            "title": "Teachers",
+            "type": "teachers"
+        },
+        {
+            "channels": [{
+                "name": "electronics",
+                "title": "Electronics",
+                "type": "subject"
+            }],
+            "name": "teachers",
+            "title": "Teachers",
+            "type": "teachers"
+        },
+        {
+            "channels": [{
+                "name": "arduino",
+                "title": "Arduino",
+                "type": "subject"
+            }],
+            "name": "teachers",
+            "title": "Teachers",
+            "type": "teachers"
+        },
+        {
+            "channels": [{
+                "name": "3d-printing",
+                "title": "3D Printing",
+                "type": "subject"
+            }],
+            "name": "teachers",
+            "title": "Teachers",
+            "type": "teachers"
+        }
+    ],
+    "license": {
+        "fullName": "Attribution-NonCommercial-ShareAlike",
+        "shortName": "by-nc-sa",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    "editUrl": "/editInstructable/edit/EUJE81NKPQWTOY9",
+    "modifiedDate": "2022-10-03 14:11:02.0",
+    "fullAccessFlag": false,
+    "homePageFeatureFlag": false,
+    "files": [
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "Screen Shot 2021-05-12 at 9.59.31 AM.png",
+            "modifiedDate": "2021-06-11 14:22:42.0",
+            "width": 1724,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FKD/CNG5/KPSCA1VV/FKDCNG5KPSCA1VV.png",
+            "imageNotes": [],
+            "id": "FKDCNG5KPSCA1VV",
+            "height": 1198
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "Screen Shot 2021-06-11 at 5.52.02 PM.png",
+            "modifiedDate": "2021-06-11 17:52:59.0",
+            "width": 1900,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FVC/S00O/KPSCA9NG/FVCS00OKPSCA9NG.png",
+            "imageNotes": [],
+            "id": "FVCS00OKPSCA9NG",
+            "height": 1616
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "Screen Shot 2021-06-11 at 5.49.59 PM.png",
+            "modifiedDate": "2021-06-11 17:52:47.0",
+            "width": 1904,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/F5T/UBT6/KPSCA9MD/F5TUBT6KPSCA9MD.png",
+            "imageNotes": [],
+            "id": "F5TUBT6KPSCA9MD",
+            "height": 1608
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "Screen Shot 2021-06-11 at 5.44.48 PM.png",
+            "modifiedDate": "2021-06-11 17:45:29.0",
+            "width": 1884,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FJA/6R6R/KPSCA96E/FJA6R6RKPSCA96E.png",
+            "imageNotes": [],
+            "id": "FJA6R6RKPSCA96E",
+            "height": 1606
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "Screen Shot 2021-05-01 at 12.52.15 AM.png",
+            "modifiedDate": "2021-06-11 14:19:29.0",
+            "width": 2638,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FFM/W5OU/KPSCA1UB/FFMW5OUKPSCA1UB.png",
+            "imageNotes": [],
+            "id": "FFMW5OUKPSCA1UB",
+            "height": 1478
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "Screen Shot 2021-05-12 at 4.11.57 PM.png",
+            "modifiedDate": "2021-06-11 17:47:43.0",
+            "width": 1068,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/F0U/149B/KPSCA9CX/F0U149BKPSCA9CX.png",
+            "imageNotes": [],
+            "id": "F0U149BKPSCA9CX",
+            "height": 1614
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "Screen Shot 2021-05-12 at 10.52.58 AM.png",
+            "modifiedDate": "2021-06-11 14:22:51.0",
+            "width": 1558,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/F3Q/AYF5/KPSCA1W6/F3QAYF5KPSCA1W6.png",
+            "imageNotes": [],
+            "id": "F3QAYF5KPSCA1W6",
+            "height": 912
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "Screen Shot 2021-05-12 at 4.11.37 PM.png",
+            "modifiedDate": "2021-06-11 14:21:48.0",
+            "width": 1016,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FZU/1OCL/KPSCA1VC/FZU1OCLKPSCA1VC.png",
+            "imageNotes": [],
+            "id": "FZU1OCLKPSCA1VC",
+            "height": 1610
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "Screen Shot 2021-05-12 at 1.57.19 PM.png",
+            "modifiedDate": "2021-06-11 14:20:37.0",
+            "width": 1482,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/F2X/ATDR/KPSCA1UM/F2XATDRKPSCA1UM.png",
+            "imageNotes": [],
+            "id": "F2XATDRKPSCA1UM",
+            "height": 1384
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "Screen Shot 2021-05-12 at 1.58.02 PM.png",
+            "modifiedDate": "2021-06-11 14:20:57.0",
+            "width": 1754,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FTC/7S3R/KPSCA1UP/FTC7S3RKPSCA1UP.png",
+            "imageNotes": [],
+            "id": "FTC7S3RKPSCA1UP",
+            "height": 1552
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "Screen Shot 2021-05-12 at 8.11.38 PM.png",
+            "modifiedDate": "2021-06-11 14:22:15.0",
+            "width": 1252,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FV0/B8S6/KPSCA1VJ/FV0B8S6KPSCA1VJ.png",
+            "imageNotes": [],
+            "id": "FV0B8S6KPSCA1VJ",
+            "height": 1176
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "Screen Shot 2021-05-12 at 8.31.19 AM.png",
+            "modifiedDate": "2021-06-11 14:22:39.0",
+            "width": 1402,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/F61/4DKS/KPSCA1VT/F614DKSKPSCA1VT.png",
+            "imageNotes": [],
+            "id": "F614DKSKPSCA1VT",
+            "height": 1132
+        }
+    ],
+    "suppliesFiles": [],
+    "status": "PUBLISHED",
+    "featuredDate": "2021-06-14 09:50:45.0"
+}
