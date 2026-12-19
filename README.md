@@ -215,6 +215,8 @@ motors.
 
 ## Bill of Material and build guide (PDF)
 
+- **Bill of Material (web page):** [open in the browser](https://toolknox.github.io/hawkridge-arduino-mm-color-sorter/bill-of-material.html) - click straight through to each part.
+- More Hawkridge builds: [browse every project with its parts list](https://toolknox.github.io/?utm_source=github&utm_medium=readme&utm_campaign=arduino-mm-color-sorter)
 - [Bill of Material (PDF)](docs/Arduino%20Candy%20Color%20Sorter%20with%20Six-Compartment%20Jar%20-%20Bill%20of%20Material.pdf) - every part to buy, with shop links.
 - [Build Guide (PDF)](docs/Arduino%20Candy%20Color%20Sorter%20with%20Six-Compartment%20Jar%20-%20Build%20Guide.pdf)
 
